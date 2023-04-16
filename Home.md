@@ -10,6 +10,9 @@ This repository was developed to  design quantum simulations of Electron-Nuclear
   * Study of variational properties of eigenvalue problem by finite element method
     * `01_Code.ipynb` Julia code to simulate eigenvalue problem of quantum harmonic oscillator 1D.
     * `02_Code.ipynb` Julia code to simulate eigenvalue problem of finite well potential 1D.
+    * `03_Code.ipynb` Julia code to simulate eigenvalue problem of finite well potential 2D.
+* 
+
 
 * `modules` folder: Here we can find auxiliary codes (also called modules codes) with specific functions and algorithms that we can use in different simulations. 
   * `module_eigen.jl`: auxiliary code to create and resolve general eigenvalue problem.
