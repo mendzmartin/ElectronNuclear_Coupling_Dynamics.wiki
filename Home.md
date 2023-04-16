@@ -11,7 +11,7 @@ This repository was developed to  design quantum simulations of Electron-Nuclear
     * `01_Code.ipynb` Julia code to simulate eigenvalue problem of quantum harmonic oscillator 1D.
     * `02_Code.ipynb` Julia code to simulate eigenvalue problem of finite well potential 1D.
     * `03_Code.ipynb` Julia code to simulate eigenvalue problem of finite well potential 2D.
-    * ![03_Code_auxiliary_tests.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/03_Code_auxiliary_tests.ipynb) Julia code to simulate eigenvalue problem of finite well potential 2D.
+    * [03_Code_auxiliary_tests.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/03_Code_auxiliary_tests.ipynb) Julia code to simulate eigenvalue problem of finite well potential 2D.
 
 
 * `modules` folder: Here we can find auxiliary codes (also called modules codes) with specific functions and algorithms that we can use in different simulations. 
