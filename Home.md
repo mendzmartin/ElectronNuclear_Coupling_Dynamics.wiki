@@ -22,3 +22,7 @@ This repository was developed to  design quantum simulations of Electron-Nuclear
 * [gridap_makie folder](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/tree/main/gridap_makie): Here we can find all of Julia packages related to Gridap Makie and other specifics useful packages.
 
 * [outputs folder](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/tree/main/outputs): Here we can find output data from specific simulations in general the sub directories were called with the same name of his generator code.
+
+***
+
+From this link [Mendez_Pont_Informe_Cuantos2023.pdf](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/references/Mendez_Pont_Informe_Cuantos2023.pdf) you can check the report of the research work about Electron-Nucleus Coupling Model.
