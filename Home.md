@@ -1,4 +1,4 @@
-# Welcome to the `ElectronNuclear_Coupling_Dynamics` wiki!
+# Welcome to the `Electron Nuclear Coupling Dynamics` wiki!
 
 This repository was developed to  design quantum simulations of Electron-Nuclear coupling dynamics
 
@@ -9,10 +9,11 @@ This repository was developed to  design quantum simulations of Electron-Nuclear
 * [codes folder](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/tree/main/codes): Here we can find specific codes and prototypes codes developed to understand quantum dynamics.
   * Study of variational properties of eigenvalue problem by finite element method
     * [01_Code.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/01_Code.ipynb) Julia code to simulate eigenvalue problem of quantum harmonic oscillator 1D.
-    * [02_Code.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/02_Code.ipynb) Julia code to simulate eigenvalue problem of finite well potential 1D.
-    * [03_Code.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/03_Code.ipynb) Julia code to simulate eigenvalue problem of finite well potential 2D.
-    * [03_Code_auxiliary_tests.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/03_Code_auxiliary_tests.ipynb) Julia code to simulate eigenvalue problem of finite well potential 2D.
-
+    * [02_Code.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/02_Code.ipynb) Julia code to simulate eigenvalue problem of finite well potential 1D. (see [report](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/references/FiniteWellPotential.pdf))
+    * [03_Code.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/03_Code.ipynb) Julia code to simulate eigenvalue problem Electron Nuclear Coupling Dynamics 1D and 2D.
+    * [03_Code_auxiliary_tests.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/03_Code_auxiliary_tests.ipynb) Julia code to prove different ways to resolve eigenvalue problem Electron Nuclear Coupling Dynamics 2D, and calculation of information theory properties.
+    * [03_Code_JuliaPure.jl](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/03_Code_JuliaPure.jl) similar to `03_Code.ipynb` and `03_Code_auxiliary_tests.ipynb` but in Julia pure language to run into cluster.
+    * [03_Code_JuliaPure_data_post_processing.ipynb](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/codes/03_Code_JuliaPure_data_post_processing.ipynb) Julia script to post processing results from `03_Code_JuliaPure.jl`.
 
 * [modules folder](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/tree/main/modules): Here we can find auxiliary codes (also called modules codes) with specific functions and algorithms that we can use in different simulations. 
   * [module_eigen.jl](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/modules/module_eigen.jl): auxiliary code to create and resolve general eigenvalue problem.
