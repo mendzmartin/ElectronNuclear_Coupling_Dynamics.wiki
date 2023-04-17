@@ -24,5 +24,5 @@ This repository was developed to  design quantum simulations of Electron-Nuclear
 * [outputs folder](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/tree/main/outputs): Here we can find output data from specific simulations in general the sub directories were called with the same name of his generator code.
 
 ***
-
-From this link [Mendez_Pont_Informe_Cuantos2023.pdf](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/references/Mendez_Pont_Informe_Cuantos2023.pdf) you can check the report of the research work about Electron-Nucleus Coupling Model.
+## Auxiliary information
+You can check the [report](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/blob/main/references/Mendez_Pont_Informe_Cuantos2023.pdf) of the research work about Electron-Nucleus Coupling Model.
