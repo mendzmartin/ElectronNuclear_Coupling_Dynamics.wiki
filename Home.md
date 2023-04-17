@@ -23,4 +23,13 @@ This repository was developed to  design quantum simulations of Electron-Nuclear
 
 * [outputs folder](https://github.com/mendzmartin/ElectronNuclear_Coupling_Dynamics/tree/main/outputs): Here we can find output data from specific simulations in general the sub directories were called with the same name of his generator code.
 
-***
+\begin{center}
+{\large \textbf{Información mutua y entropía de Von Neumann en la dinámica cuántica de un modelo de acoplamiento Electrón-Núcleo}}
+
+Martín, Méndez \& Federico Manuel, Pont
+
+{\footnotesize Grupo de Teoría de la Materia Condensada (GTMC), Instituto de Física Enrique Gaviola (IFEG).}
+
+{\footnotesize Facultad de Matemática, Astronomía, Física y Computación (FaMAF), Universidad Nacional de Córdoba (UNC).}
+\end{center}
+
